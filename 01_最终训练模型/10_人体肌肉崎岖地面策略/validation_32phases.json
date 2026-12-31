@@ -1,0 +1,976 @@
+{
+  "task": "rough_terrain",
+  "split": "heldout",
+  "passed": null,
+  "successes": 30,
+  "trials": 32,
+  "rank": null,
+  "episodes": [
+    {
+      "start_index": 35,
+      "duration_s": 10.03,
+      "progress": 1.0,
+      "last_position_m": 4.106,
+      "final_error_m": 0.038,
+      "path_rmse_m": 0.0579,
+      "touched": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "checks": {
+        "missing_surfaces": []
+      },
+      "success": true,
+      "outcome": "complete",
+      "x_offset_m": 0.010727088025669154,
+      "velocity_offset_m_s": 0.026210675215965366
+    },
+    {
+      "start_index": 58,
+      "duration_s": 9.8,
+      "progress": 0.9944228557889903,
+      "last_position_m": 4.072,
+      "final_error_m": 0.0525,
+      "path_rmse_m": 0.0546,
+      "touched": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "checks": {
+        "missing_surfaces": []
+      },
+      "success": true,
+      "outcome": "complete",
+      "x_offset_m": -0.005144230276161644,
+      "velocity_offset_m_s": 0.032644779522191886
+    },
+    {
+      "start_index": 55,
+      "duration_s": 9.83,
+      "progress": 0.9944901352664952,
+      "last_position_m": 4.073,
+      "final_error_m": 0.0534,
+      "path_rmse_m": 0.058,
+      "touched": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "checks": {
+        "missing_surfaces": []
+      },
+      "success": true,
+      "outcome": "complete",
+      "x_offset_m": -0.009144762767637045,
+      "velocity_offset_m_s": -0.029505957579701602
+    },
+    {
+      "start_index": 29,
+      "duration_s": 10.09,
+      "progress": 0.9938681491972883,
+      "last_position_m": 4.07,
+      "final_error_m": 0.0521,
+      "path_rmse_m": 0.0522,
+      "touched": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "checks": {
+        "missing_surfaces": []
+      },
+      "success": true,
+      "outcome": "complete",
+      "x_offset_m": -0.006688103544596534,
+      "velocity_offset_m_s": 0.031410613956178154
+    },
+    {
+      "start_index": 34,
+      "duration_s": 10.04,
+      "progress": 0.9942318362941422,
+      "last_position_m": 4.071,
+      "final_error_m": 0.0524,
+      "path_rmse_m": 0.0539,
+      "touched": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "checks": {
+        "missing_surfaces": []
+      },
+      "success": true,
+      "outcome": "complete",
+      "x_offset_m": -0.01010208113017579,
+      "velocity_offset_m_s": 0.027934999304634653
+    },
+    {
+      "start_index": 15,
+      "duration_s": 10.23,
+      "progress": 0.9940626567142057,
+      "last_position_m": 4.071,
+      "final_error_m": 0.0456,
+      "path_rmse_m": 0.06,
+      "touched": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "checks": {
+        "missing_surfaces": []
+      },
+      "success": true,
+      "outcome": "complete",
+      "x_offset_m": 0.00715095589810073,
+      "velocity_offset_m_s": 0.0328522976542303
+    },
+    {
+      "start_index": 1,
+      "duration_s": 10.37,
+      "progress": 0.9915904520228976,
+      "last_position_m": 4.061,
+      "final_error_m": 0.066,
+      "path_rmse_m": 0.0665,
+      "touched": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "checks": {
+        "missing_surfaces": []
+      },
+      "success": true,
+      "outcome": "complete",
+      "x_offset_m": -0.00046440454246763317,
+      "velocity_offset_m_s": -0.01352834574287462
+    },
+    {
+      "start_index": 40,
+      "duration_s": 9.98,
+      "progress": 0.9940057401106424,
+      "last_position_m": 4.071,
+      "final_error_m": 0.0522,
+      "path_rmse_m": 0.0534,
+      "touched": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "checks": {
+        "missing_surfaces": []
+      },
+      "success": true,
+      "outcome": "complete",
+      "x_offset_m": 0.005770961698961175,
+      "velocity_offset_m_s": -0.008803671956426652
+    },
+    {
+      "start_index": 47,
+      "duration_s": 9.91,
+      "progress": 0.9944949123081439,
+      "last_position_m": 4.073,
+      "final_error_m": 0.0518,
+      "path_rmse_m": 0.0534,
+      "touched": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "checks": {
+        "missing_surfaces": []
+      },
+      "success": true,
+      "outcome": "complete",
+      "x_offset_m": -0.009843000430934664,
+      "velocity_offset_m_s": -0.003823700176516686
+    },
+    {
+      "start_index": 72,
+      "duration_s": 9.66,
+      "progress": 0.9938036257784659,
+      "last_position_m": 4.07,
+      "final_error_m": 0.0516,
+      "path_rmse_m": 0.0616,
+      "touched": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "checks": {
+        "missing_surfaces": []
+      },
+      "success": true,
+      "outcome": "complete",
+      "x_offset_m": -0.008143699872239082,
+      "velocity_offset_m_s": 0.02108831234526406
+    },
+    {
+      "start_index": 2,
+      "duration_s": 10.36,
+      "progress": 0.993947057345517,
+      "last_position_m": 4.07,
+      "final_error_m": 0.0494,
+      "path_rmse_m": 0.0598,
+      "touched": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "checks": {
+        "missing_surfaces": []
+      },
+      "success": true,
+      "outcome": "complete",
+      "x_offset_m": 0.006748239660685464,
+      "velocity_offset_m_s": -0.011586671681838478
+    },
+    {
+      "start_index": 14,
+      "duration_s": 10.24,
+      "progress": 0.9953624157781872,
+      "last_position_m": 4.076,
+      "final_error_m": 0.0516,
+      "path_rmse_m": 0.0638,
+      "touched": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "checks": {
+        "missing_surfaces": []
+      },
+      "success": true,
+      "outcome": "complete",
+      "x_offset_m": 0.005153190357598002,
+      "velocity_offset_m_s": -0.0006625042212086013
+    },
+    {
+      "start_index": 51,
+      "duration_s": 9.87,
+      "progress": 0.9943113667272643,
+      "last_position_m": 4.072,
+      "final_error_m": 0.0482,
+      "path_rmse_m": 0.056,
+      "touched": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "checks": {
+        "missing_surfaces": []
+      },
+      "success": true,
+      "outcome": "complete",
+      "x_offset_m": 0.009941468699317682,
+      "velocity_offset_m_s": 0.022285378108704262
+    },
+    {
+      "start_index": 33,
+      "duration_s": 10.05,
+      "progress": 1.0,
+      "last_position_m": 4.103,
+      "final_error_m": 0.0516,
+      "path_rmse_m": 0.0574,
+      "touched": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "checks": {
+        "missing_surfaces": []
+      },
+      "success": true,
+      "outcome": "complete",
+      "x_offset_m": 0.008979607589475951,
+      "velocity_offset_m_s": 0.018331036747734793
+    },
+    {
+      "start_index": 38,
+      "duration_s": 10.0,
+      "progress": 0.997792378041228,
+      "last_position_m": 4.086,
+      "final_error_m": 0.0197,
+      "path_rmse_m": 0.0576,
+      "touched": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "checks": {
+        "missing_surfaces": []
+      },
+      "success": true,
+      "outcome": "complete",
+      "x_offset_m": 0.008865005668042734,
+      "velocity_offset_m_s": 0.014469448520157517
+    },
+    {
+      "start_index": 5,
+      "duration_s": 10.33,
+      "progress": 0.9908143528128877,
+      "last_position_m": 4.058,
+      "final_error_m": 0.0679,
+      "path_rmse_m": 0.0772,
+      "touched": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "checks": {
+        "missing_surfaces": []
+      },
+      "success": true,
+      "outcome": "complete",
+      "x_offset_m": 0.010447285380982978,
+      "velocity_offset_m_s": 0.008629437388473445
+    },
+    {
+      "start_index": 73,
+      "duration_s": 7.98,
+      "progress": 0.9882058089594562,
+      "last_position_m": 4.047,
+      "final_error_m": 0.4023,
+      "path_rmse_m": 0.0743,
+      "touched": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12
+      ],
+      "checks": {
+        "missing_surfaces": [
+          11
+        ]
+      },
+      "success": false,
+      "outcome": "off_track",
+      "x_offset_m": -0.009222273899039115,
+      "velocity_offset_m_s": -0.019937376507702356
+    },
+    {
+      "start_index": 23,
+      "duration_s": 10.15,
+      "progress": 0.9955299751233598,
+      "last_position_m": 4.077,
+      "final_error_m": 0.0457,
+      "path_rmse_m": 0.0604,
+      "touched": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "checks": {
+        "missing_surfaces": []
+      },
+      "success": true,
+      "outcome": "complete",
+      "x_offset_m": -0.0024774316851479423,
+      "velocity_offset_m_s": 0.02639528809542
+    },
+    {
+      "start_index": 3,
+      "duration_s": 4.75,
+      "progress": 0.5625544225187177,
+      "last_position_m": 2.31,
+      "final_error_m": 1.7862,
+      "path_rmse_m": 0.126,
+      "touched": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "checks": {
+        "missing_surfaces": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "success": false,
+      "outcome": "off_track",
+      "x_offset_m": 0.0036814994814653966,
+      "velocity_offset_m_s": -0.024700917955223237
+    },
+    {
+      "start_index": 82,
+      "duration_s": 9.56,
+      "progress": 0.9968532402925645,
+      "last_position_m": 4.082,
+      "final_error_m": 0.0423,
+      "path_rmse_m": 0.0621,
+      "touched": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "checks": {
+        "missing_surfaces": []
+      },
+      "success": true,
+      "outcome": "complete",
+      "x_offset_m": 0.00673322318171149,
+      "velocity_offset_m_s": 0.01566762171076902
+    },
+    {
+      "start_index": 39,
+      "duration_s": 9.99,
+      "progress": 1.0,
+      "last_position_m": 4.108,
+      "final_error_m": 0.0392,
+      "path_rmse_m": 0.0582,
+      "touched": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "checks": {
+        "missing_surfaces": []
+      },
+      "success": true,
+      "outcome": "complete",
+      "x_offset_m": 0.005271456862294608,
+      "velocity_offset_m_s": 0.01173080072160753
+    },
+    {
+      "start_index": 95,
+      "duration_s": 9.43,
+      "progress": 0.9946130910867595,
+      "last_position_m": 4.073,
+      "final_error_m": 0.0531,
+      "path_rmse_m": 0.057,
+      "touched": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "checks": {
+        "missing_surfaces": []
+      },
+      "success": true,
+      "outcome": "complete",
+      "x_offset_m": 0.00456742800423314,
+      "velocity_offset_m_s": -0.016191912707201512
+    },
+    {
+      "start_index": 7,
+      "duration_s": 10.31,
+      "progress": 0.994477028162663,
+      "last_position_m": 4.072,
+      "final_error_m": 0.0464,
+      "path_rmse_m": 0.0584,
+      "touched": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "checks": {
+        "missing_surfaces": []
+      },
+      "success": true,
+      "outcome": "complete",
+      "x_offset_m": -0.011713741777966366,
+      "velocity_offset_m_s": -0.023044255757144305
+    },
+    {
+      "start_index": 19,
+      "duration_s": 10.19,
+      "progress": 0.9934305360740469,
+      "last_position_m": 4.068,
+      "final_error_m": 0.0534,
+      "path_rmse_m": 0.0713,
+      "touched": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "checks": {
+        "missing_surfaces": []
+      },
+      "success": true,
+      "outcome": "complete",
+      "x_offset_m": 0.001068010602753829,
+      "velocity_offset_m_s": 0.01831864129377203
+    },
+    {
+      "start_index": 77,
+      "duration_s": 9.61,
+      "progress": 0.9937112489315256,
+      "last_position_m": 4.069,
+      "final_error_m": 0.0533,
+      "path_rmse_m": 0.0516,
+      "touched": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "checks": {
+        "missing_surfaces": []
+      },
+      "success": true,
+      "outcome": "complete",
+      "x_offset_m": -0.005694549972012677,
+      "velocity_offset_m_s": 0.028390077517497794
+    },
+    {
+      "start_index": 69,
+      "duration_s": 9.69,
+      "progress": 1.0,
+      "last_position_m": 4.096,
+      "final_error_m": 0.0324,
+      "path_rmse_m": 0.0662,
+      "touched": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "checks": {
+        "missing_surfaces": []
+      },
+      "success": true,
+      "outcome": "complete",
+      "x_offset_m": 0.0008332744025158836,
+      "velocity_offset_m_s": -0.02672442287731023
+    },
+    {
+      "start_index": 42,
+      "duration_s": 9.96,
+      "progress": 0.9945870921165698,
+      "last_position_m": 4.073,
+      "final_error_m": 0.0525,
+      "path_rmse_m": 0.0545,
+      "touched": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "checks": {
+        "missing_surfaces": []
+      },
+      "success": true,
+      "outcome": "complete",
+      "x_offset_m": 0.003911706274764799,
+      "velocity_offset_m_s": -0.031691022934980974
+    },
+    {
+      "start_index": 16,
+      "duration_s": 10.22,
+      "progress": 0.9945965036715072,
+      "last_position_m": 4.073,
+      "final_error_m": 0.0588,
+      "path_rmse_m": 0.0687,
+      "touched": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "checks": {
+        "missing_surfaces": []
+      },
+      "success": true,
+      "outcome": "complete",
+      "x_offset_m": 0.0060787608972621525,
+      "velocity_offset_m_s": -0.013458047581388723
+    },
+    {
+      "start_index": 36,
+      "duration_s": 10.02,
+      "progress": 0.9944619240371586,
+      "last_position_m": 4.072,
+      "final_error_m": 0.053,
+      "path_rmse_m": 0.0562,
+      "touched": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "checks": {
+        "missing_surfaces": []
+      },
+      "success": true,
+      "outcome": "complete",
+      "x_offset_m": 0.00016806317206597907,
+      "velocity_offset_m_s": -0.013409361904924411
+    },
+    {
+      "start_index": 70,
+      "duration_s": 9.68,
+      "progress": 0.9927130411718827,
+      "last_position_m": 4.065,
+      "final_error_m": 0.0512,
+      "path_rmse_m": 0.0577,
+      "touched": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "checks": {
+        "missing_surfaces": []
+      },
+      "success": true,
+      "outcome": "complete",
+      "x_offset_m": 0.008452794280204595,
+      "velocity_offset_m_s": 0.027383672056776623
+    },
+    {
+      "start_index": 24,
+      "duration_s": 10.14,
+      "progress": 0.9908363587422423,
+      "last_position_m": 4.058,
+      "final_error_m": 0.0656,
+      "path_rmse_m": 0.0632,
+      "touched": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "checks": {
+        "missing_surfaces": []
+      },
+      "success": true,
+      "outcome": "complete",
+      "x_offset_m": -0.008850294375072319,
+      "velocity_offset_m_s": 0.02667179263679658
+    },
+    {
+      "start_index": 43,
+      "duration_s": 9.95,
+      "progress": 0.9928914766571932,
+      "last_position_m": 4.066,
+      "final_error_m": 0.0577,
+      "path_rmse_m": 0.0483,
+      "touched": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "checks": {
+        "missing_surfaces": []
+      },
+      "success": true,
+      "outcome": "complete",
+      "x_offset_m": -0.005399781039504302,
+      "velocity_offset_m_s": 0.03242244591137154
+    }
+  ],
+  "update": 522,
+  "steps": 68419584,
+  "seed": 8712,
+  "protocol": "32 distinct starts in first second excluding selection cases, X and Y-velocity perturbations"
+}

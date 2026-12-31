@@ -1,0 +1,44 @@
+{
+  "format": 1,
+  "task": "rough_terrain",
+  "reference": "1d5dca632414e3132389dbdaf509a1a317fd2d57c42315491c71f66cf2ba67c2",
+  "state": "passed",
+  "envs": 4096,
+  "steps": 68419584,
+  "update": 522,
+  "selected_update": 522,
+  "standard": {
+    "start_index": 0,
+    "duration_s": 10.38,
+    "progress": 0.9914129826901076,
+    "last_position_m": 4.06,
+    "final_error_m": 0.0645,
+    "path_rmse_m": 0.066,
+    "touched": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "checks": {
+      "missing_surfaces": []
+    },
+    "success": true,
+    "outcome": "complete",
+    "x_offset_m": 0.0,
+    "velocity_offset_m_s": 0.0
+  },
+  "selection_successes": 8,
+  "selection_count": 8,
+  "heldout_successes": 30,
+  "heldout_count": 32
+}

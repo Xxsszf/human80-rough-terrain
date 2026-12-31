@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+model/
+*.log
+src/run/
+src/exported_policy.pt
+src/STOP.request

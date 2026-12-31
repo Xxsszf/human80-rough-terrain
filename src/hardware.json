@@ -1,0 +1,76 @@
+{
+  "task": "rough_terrain",
+  "backend": "MuJoCo Warp + zero-LR PPO workload",
+  "recommended_envs": 4096,
+  "max_safe_tested": 8192,
+  "rollout": 32,
+  "minibatch": 8192,
+  "ppo_epochs": 4,
+  "measurements": [
+    {
+      "envs": 1024,
+      "sps": 40063,
+      "samples": [
+        40063,
+        40877,
+        39600
+      ],
+      "free_mib": 6217,
+      "time": "2026-12-31 16:17:38",
+      "usable": true
+    },
+    {
+      "envs": 2048,
+      "sps": 47634,
+      "samples": [
+        47634,
+        46234,
+        47853
+      ],
+      "free_mib": 5877,
+      "time": "2026-12-31 16:18:00",
+      "usable": true
+    },
+    {
+      "envs": 4096,
+      "sps": 50620,
+      "samples": [
+        51735,
+        50211,
+        50620
+      ],
+      "free_mib": 5157,
+      "time": "2026-12-31 16:18:27",
+      "usable": true
+    },
+    {
+      "envs": 6144,
+      "sps": 52133,
+      "samples": [
+        52005,
+        52133,
+        52343
+      ],
+      "free_mib": 4441,
+      "time": "2026-12-31 16:18:59",
+      "usable": true
+    },
+    {
+      "envs": 8192,
+      "sps": 50764,
+      "samples": [
+        51101,
+        49448,
+        50764
+      ],
+      "free_mib": 3747,
+      "time": "2026-12-31 16:19:37",
+      "usable": true
+    },
+    {
+      "envs": 12288,
+      "usable": false,
+      "reason": "vram"
+    }
+  ]
+}
